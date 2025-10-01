@@ -1,0 +1,244 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e6d0bc;
+}
+
+.nav-bar {
+    position: sticky;
+    top: 0;
+    opacity: 0.9;
+    background-color: white;
+    color: #a7755c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 17px;
+    padding: 10px;
+    height: 30px;
+    border-radius: 15px;
+
+}
+
+.nav-bar h1 {
+    font-family: "Pacifico", cursive;
+
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+
+}
+
+.cart {
+    background-color: #a7755c;
+    color: white;
+    border: none;
+    width: 150px;
+    height: 40px;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 15px;
+}
+
+li {
+    padding: 0px 50px;
+}
+
+.nav-list a {
+    display: flex;
+    text-decoration: none;
+    color: #a7755c;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.nav-list a:hover {
+    background-color: #e6d0bc;
+    transition: .3s;
+
+}
+
+.home {
+    background-image: url(pngtree-top-desk-with-blur-restaurant-background-wooden-table-image_15665383.jpg);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    width: 100%;
+    height: 500px;
+}
+
+.text {
+    background-color: rgba(255, 255, 255, 0.53);
+    color: #644738;
+    font-size: 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin: 150px;
+}
+
+h2 {
+    background-color: #a7755c;
+    border-radius: 15px;
+    padding: 5px;
+    color: #ffffff;
+}
+
+.all {
+    border-radius: 20px;
+    width: fit-content;
+    height: fit-content;
+    text-align: center;
+    margin: auto;
+}
+
+.order img {
+    width: 200px;
+    border-radius: 15px;
+}
+
+.order {
+    color: #644738;
+
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    margin: 0 30px;
+}
+
+.order:hover img {
+    opacity: 0.7;
+    transition: .3s;
+
+
+}
+
+.block {
+    margin: 15px;
+}
+
+.cost {
+    color: #9A3F3F;
+    font-size: 20px;
+
+}
+
+.title {
+    color: gray;
+}
+
+.info {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #a7755c;
+    color: white;
+    border: none;
+    font-weight: bold;
+    width: 150px;
+    height: 40px;
+    border-radius: 15px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(95, 27, 27);
+    transition: .3s;
+}
+
+.contact {
+    color: #9A3F3F;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #fff5f1;
+    border-radius: 20px;
+    width: 1200px;
+    height: fit-content;
+    text-align: center;
+    margin: auto;
+    padding-bottom: 10px;
+}
+
+.contact h2 {
+    background-color: #a7755c;
+    border-radius: 15px 15px 0 0;
+}
+
+input,
+textarea {
+    border-radius: 5px;
+    height: 30px;
+    width: 250px;
+    background-color: rgb(234, 232, 232);
+    border: rgb(234, 232, 232);
+}
+
+.Offers {
+    width: fit-content;
+    border-radius: 15px;
+    margin: auto;
+    text-align: center;
+}
+
+.old-cost {
+    text-decoration: line-through;
+}
+
+.about {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #443027c4;
+    width: 100%;
+    height: fit-content;
+    text-align: center;
+    margin: auto;
+    padding-bottom: 10px;
+}
+
+.about h2 {
+    border-radius: 0;
+}
+
+.about h3 {
+    color: #644738;
+    background-color: #fff5f1;
+    display: inline-block;
+    border-radius: 0 20px;
+    width: 150px;
+}
+
+.cart-page {
+    color: #644738;
+    font-size: 30px;
+    font-weight: bold;
+    background-color: #fff5f1;
+    box-shadow: 10px 10px 15px black;
+    border-radius: 20px;
+    width: 500px;
+    height: fit-content;
+    text-align: center;
+    margin: auto;
+    margin-top: 150px;
+    padding: 20px;
+}
+
+.cart-page img {
+    width: 150px;
+}
+
+.cart-page button {
+    height: 50px;
+    font-size: 15px;
+    width: 200px;
+}
